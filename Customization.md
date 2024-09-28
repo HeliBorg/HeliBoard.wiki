@@ -16,6 +16,8 @@ Colors are saved in a format that allows loading to both day and night themes.
 
 On the bottom you have a text field that serves no purpose but to preview the current theme.
 
+Note: if you're using dynamic colors (available only for Android 12+), you don't need to activate the “Auto day/night mode” setting for keyboard colors to follow your device's day/night mode, unless you want to use different background images.
+
 # Layouts
 You can customize all keyboard layouts available in the app.
 
