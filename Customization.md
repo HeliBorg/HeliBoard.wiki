@@ -26,6 +26,8 @@ For the main layout, you can do this in _languages & layouts_, when _use system 
 
 Other layouts are available in _advanced settings_, and can be edited the same way (but not loaded from files directly).
 
+You'll find plenty of explanations in this wiki, [here](https://github.com/Helium314/HeliBoard/wiki/Layouts).
+
 # Dictionaries
 
 You can add custom dictionaries, or replace a built-in "main" dictionary. Adding is done in _languages & layouts_ by tapping the `+` next to _dictionaries_. Alternatively you can open a .dict file in a file explorer with HeliBoard and choose the language.
