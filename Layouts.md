@@ -184,7 +184,7 @@ Usually the label is what is displayed on the key. However, there are some speci
 
    </details>
 
-* It's also possible to specify an icon, like ``{ "label": "!icon/previous_key|!code/key_action_previous" }`.
+* It's also possible to specify an icon, like `{ "label": "!icon/previous_key|!code/key_action_previous" }`.
 
    <details>
    <summary><b><i>Click to see available icons</i></b></summary>
