@@ -346,7 +346,7 @@ Here are the different classes:
   // Keyboard view space bar with numpad view space bar icon
   { "label": "!icon/space_key_for_number_layout|!code/32", "labelFlags": 4, "width": -1 },
   // @ is displayed on the key, but the letter `a` will be written
-  { "label": "@|!code/97", "width": -1 }
+  { "label": "@|!code/97", "width": 0.1 }
    ```
    </details>
 
