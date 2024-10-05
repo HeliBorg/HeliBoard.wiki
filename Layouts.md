@@ -241,7 +241,7 @@ Usually the label is what is displayed on the key. However, there are some speci
    | search_key | resize_onehanded_key |
    | send_key | toolbar_key |
    | next_key | bin |
-   | done_key |  |
+   | done_key | incognito |
 
    </details>
 
