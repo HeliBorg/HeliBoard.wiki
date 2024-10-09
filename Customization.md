@@ -22,6 +22,7 @@ Note: if you're using dynamic colors (available only for Android 12+), you don't
 You can customize all keyboard layouts available in the app.
 
 For the main layout, you can do this in _languages & layouts_, when _use system languages_ is disabled. Then tap on a language and select the `+` next to "layout" and click "add custom layout". Then you can either load a layout from a file, or copy an existing layout. Once you have the new layout, tap to edit it.
+
 [Simple layouts](https://github.com/Helium314/HeliBoard/blob/main/layouts.md#simple-format) are mostly straightforward to edit, but the more powerful and customizable [Json format](https://github.com/Helium314/HeliBoard/blob/main/layouts.md#json-format) may be cumbersome to work with, especially when you just use the internal text box editor.
 
 Other layouts are available in _advanced settings_, and can be edited the same way (but not loaded from files directly).
