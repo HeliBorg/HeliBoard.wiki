@@ -1,3 +1,7 @@
+# How do I add or edit layouts in the app?
+
+See https://github.com/Helium314/HeliBoard/wiki/Customization#layouts.
+
 # What a JSON file looks like for Heliboard?
 
 - The JSON file:
