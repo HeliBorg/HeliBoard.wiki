@@ -19,6 +19,7 @@ This is a list of features / functionlity that may go unnoticed, as it is not ex
 * Swipe up from a suggestion to open more suggestions, and release on the suggestion to select it.
 * Long-press an entry in the clipboard history to pin it (keep it in clipboard until you unpin).
 * Swipe left in clipboard view to remove an entry (except when it's pinned)
+* Disabled _Personalized suggsetions_ in correction settings to clear internal history of typed words.
 * Select text and press shift to switch between uppercase, lowercase and capitalize words
 * You can add dictionaries by opening the file
   * This only works with _content-uris_ and not with _file-uris_, meaning that it may not work with some file explorers.
