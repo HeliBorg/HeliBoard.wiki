@@ -1,3 +1,5 @@
+This is information about layout intended for users. If you're looking for more technical information, check https://github.com/Helium314/HeliBoard/blob/main/layouts.md
+
 # How do I add or edit layouts in the app?
 
 See https://github.com/Helium314/HeliBoard/wiki/Customization#layouts.
