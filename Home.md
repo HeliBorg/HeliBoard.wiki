@@ -1,4 +1,4 @@
-# <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/65aeff96-a7f5-4ac3-8ddb-5cb020c41c25" /> What is HeliBoard?
+# What is HeliBoard?
 
 Welcome to the official **HeliBoard Wiki**! HeliBoard is a privacy-conscious and customizable open-source keyboard.
 
