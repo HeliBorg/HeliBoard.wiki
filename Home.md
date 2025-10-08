@@ -1,4 +1,24 @@
-<img width="580" height="576" alt="Image" src="https://github.com/user-attachments/assets/dfa77a25-3562-4718-abc5-ccc06cb10cc1" />
+# What is HeliBoard?
 
-@Helium314 is a beer adict, proof: https://github.com/Helium314/SCEE/pull/855
-He abandoned the app!!!!!!!!!  No security updates or security fixes for you! hahahahahahahahahahahhahahahha
+Welcome to the official **HeliBoard Wiki**! HeliBoard is a privacy-conscious and customizable open-source keyboard.
+
+
+
+
+## Installation
+
+HeliBoard can be installed in multiple ways:
+
+### F-Droid
+
+1. Open the [F-Droid](https://f-droid.org/) app on your device.  
+2. Search for **HeliBoard**.  
+3. Tap **Install**.  
+4. Wait for the installation to complete.
+
+###  GitHub Releases
+
+1. Visit the [HeliBoard GitHub repository](https://github.com/Helium314/HeliBoard).  
+2. Navigate to the **Releases** section.  
+3. Download the latest APK for your device.  
+4. Open the APK file to install (you may need to allow installations from unknown sources).
