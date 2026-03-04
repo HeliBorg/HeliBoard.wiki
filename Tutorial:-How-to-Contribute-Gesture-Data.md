@@ -2,6 +2,11 @@
 
 Heliboard is trying to collect data from volunteers, to help us make gesture typing better! The data collection period ends November 30th 2026, but getting data in before that is really helpful. 
 
+You can find a video containing some more details on 
+peertube: https://makertube.net/w/cQECfDkuLGR9eUQquUEo4K
+or
+youtube: https://youtu.be/CyjumVTWtJA
+
 # Install Heliboard
 
 Installing the FDroid version of Heliboard, using the FDroid client, is suggested unless you know what you are doing; Installing manually will not provide you with updates.
