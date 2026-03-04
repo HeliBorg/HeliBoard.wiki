@@ -2,10 +2,7 @@
 
 Heliboard is trying to collect data from volunteers, to help us make gesture typing better! The data collection period ends November 30th 2026, but getting data in before that is really helpful. 
 
-You can find a video containing some more details on 
-peertube: https://makertube.net/w/cQECfDkuLGR9eUQquUEo4K
-or
-youtube: https://youtu.be/CyjumVTWtJA
+You can find a video containing some more details on [PeerTube](https://makertube.net/w/cQECfDkuLGR9eUQquUEo4K) or [YouTube](https://youtu.be/CyjumVTWtJA)
 
 # Install Heliboard
 
