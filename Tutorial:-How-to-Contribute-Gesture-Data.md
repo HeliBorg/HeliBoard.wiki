@@ -100,12 +100,14 @@ Things you might want to know if you customise your keyboard a lot and want to c
 
 ## Dictionaries
 
-The only dictionaries we are collecting data from are either shipped by default in Heliboard or found in [testing dictionaries repository](https://codeberg.org/Helium314/aosp-dictionaries). If we can't find the word the gesture resolved to, to reproduce the gesture, we can't really use it effectively! To make things simpler for us, we are not going to be using any dictionaries that are not shipped by default in Heliboard.
+The only dictionaries we are collecting data from are either shipped by default in Heliboard or found in [testing dictionaries repository](https://codeberg.org/Helium314/aosp-dictionaries). If we can't find the word the gesture resolved to, to reproduce the gesture, we can't really use it effectively! To make things simpler for us, we will only collect data from the dictionaries in Heliboard or from the aforementioned repository.
 
 ## Duplicate Keys
 
 Keyboards that have the same key in multiple locations, on the base layer, will not function the way you expect when gesture typing. Only one of the keys will be considered a valid key to gesture type with. This is a limitation of gesture typing generally, that we don't know a way around. Sorry! It also may be quite confusing for us when we try to look through the data in the future. We recommend you don't do this!
 
-## Diatrics
+## Diatrics and Ligatures
 
 The gesturing library we had you download hard codes where letters with diatrics are expected to be. If you move them around, it won't do anything... because they will be ignored in favour of how the library hard codes it. Technically it won't exactly break anything. It will just mean we need to edit the data you send us later.
+
+For instance é should be on the long press of e, and ß should be on the long press of s.
