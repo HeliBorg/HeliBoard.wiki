@@ -56,13 +56,15 @@ Go to Heliboard settings ➜ gesture data gathering
 
 <img width="540" height="1170" alt="7" src="https://github.com/user-attachments/assets/1cabcab3-7484-424f-aa8d-d457d4a44c0a" />
 
-Tap "start active gathering", and just gesture the words you see on screen! In this case, the word is "crunch".
+Tap "start active gathering", and just gesture the words you see on screen! 
 
 <img width="540" height="1170" alt="8" src="https://github.com/user-attachments/assets/cffd2209-0c6d-4880-ae00-e200ee7856ff" />
 
-As a note, you will need to make sure that Heliboard is the keyboard you are currently using, otherwise we won't be able to record the gestures you make. You will know when a gesture was recognised, because the word will change!
+In this example we want you to gesture "crunch".
 
 <img width="540" height="1170" alt="9" src="https://github.com/user-attachments/assets/eb4abb4a-1421-4554-8ece-f9fdab4e724b" />
+
+As a note, you will need to make sure that Heliboard is the keyboard you are currently using, otherwise we won't be able to record the gestures you make. You will know when a gesture was recognised, because the word will change!
 
 You don't need to do all your gesture making at once. Leaving the gesture data gathering screen won't cause any data to be lost.
 
@@ -98,7 +100,7 @@ Things you might want to know if you customise your keyboard a lot and want to c
 
 ## Dictionaries
 
-If you use a custom dictionary, we have intentionally restricted gathering data using any non-default dictionary in Heliboard. If we can't find the word the gesture resolved to, to reproduce the gesture, we can't really use it effectively! To make things simpler for us, we are not going to be using any dictionaries that are not shipped by default in Heliboard.
+The only dictionaries we are collecting data from are either shipped by default in Heliboard or found in [testing dictionaries repository](https://codeberg.org/Helium314/aosp-dictionaries). If we can't find the word the gesture resolved to, to reproduce the gesture, we can't really use it effectively! To make things simpler for us, we are not going to be using any dictionaries that are not shipped by default in Heliboard.
 
 ## Duplicate Keys
 
